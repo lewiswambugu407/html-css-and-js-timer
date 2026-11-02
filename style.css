@@ -1,0 +1,45 @@
+.container {
+    border: 5px solid black;
+    border-radius: 10px 29px;
+    text-align: center;
+    font-size: 2rem;
+    font-family: Times New Roman, Times, serif;
+    height: 40vh;
+
+}
+
+.display-1 {
+    font-size: 4rem;
+    margin-bottom: 20px;
+
+}
+
+#startBtn {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#resetBtn {
+    background-color: rgb(49, 0, 128);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#stopBtn {
+    background-color: rgb(128, 0, 0);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
